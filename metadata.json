@@ -1,0 +1,6 @@
+{
+  "name": "Lumen",
+  "description": "A modern AI chatbot with persistent chat history, live voice input, and read-aloud responses.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
